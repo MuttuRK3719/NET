@@ -1,0 +1,15 @@
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\bin\Debug\net6.0\LINQPractices.exe
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\bin\Debug\net6.0\LINQPractices.deps.json
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\bin\Debug\net6.0\LINQPractices.runtimeconfig.json
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\bin\Debug\net6.0\LINQPractices.dll
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\bin\Debug\net6.0\LINQPractices.pdb
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.AssemblyInfo.cs
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.sourcelink.json
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.dll
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\refint\LINQPractices.dll
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.pdb
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\LINQPractices.genruntimeconfig.cache
+C:\Users\Dell\source\repos\LINQPractices\LINQPractices\obj\Debug\net6.0\ref\LINQPractices.dll
